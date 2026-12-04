@@ -1,0 +1,10 @@
+{
+  "name": "AUTO BUY",
+  "short_name": "AUTO BUY",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101114",
+  "theme_color": "#101114",
+  "lang": "ja",
+  "description": "商品・限定品・宿泊施設の探索と監視をまとめる個人用アシスタント"
+}
